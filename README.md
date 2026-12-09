@@ -2,7 +2,7 @@
 
 ```text
 ┌────────────────────────────────────────────────────────────────────────────┐
-│  ┌───────────────┐        ┌───────────────┐         [13:30 IST]            │
+│  ┌───────────────┐        ┌───────────────┐         [13:31 IST]            │
 │  │    \ │ /  .--.│        │   RAJ ISLAM   │          CLEAR 22C             │
 │  │   --(O)--(___)│        └───────────────┘                                │
 │  │    / │ \      │                        [HTM][JAV][JS ][TS ][SH ][CSS]   │
@@ -37,7 +37,7 @@
       <b>RAJ ISLAM</b><br />
       <code>[ JAVA (SPRING) DEVELOPER ] · [ MERN STACK] · [ Love to collab for projects]</code><br />
       <sub>Building distributed systems, storage engines &amp; full-stack web apps.</sub><br /><br />
-      <sub>India · 3 followers · 23 repositories · ★ 5 stars</sub>
+      <sub>India · 3 followers · 20 repositories · ★ 5 stars</sub>
     </td>
     <td width="116" align="right" valign="middle">
       <img src="./assets/avatar.jpg" alt="RAJ ISLAM" width="104" height="104" />
@@ -47,8 +47,8 @@
 
 <table width="100%">
   <tr>
-    <td width="25%" align="center"><h3>23</h3><sub><code>REPOSITORIES</code></sub></td>
-    <td width="25%" align="center"><h3>0</h3><sub><code>PULL REQS</code></sub></td>
+    <td width="25%" align="center"><h3>166</h3><sub><code>COMMITS (1Y)</code></sub></td>
+    <td width="25%" align="center"><h3>16</h3><sub><code>PULL REQS</code></sub></td>
     <td width="25%" align="center"><h3>5</h3><sub><code>STARS</code></sub></td>
     <td width="25%" align="center"><h3>14D</h3><sub><code>BEST STREAK</code></sub></td>
   </tr>
@@ -59,26 +59,26 @@
 <table width="100%">
   <tr>
     <td width="50%" valign="top">
-      <b><a href="https://github.com/wakelawn/V.E.I.L">V.E.I.L</a></b><br />
-      <sub>VEIL is a SQL Query Analyzer &amp; Optimization Engine. It tokenizes SQL via a lexer, parse…</sub><br /><br />
-      <code>★ 1</code> · <code>Java</code>
+      <b><a href="https://github.com/wakelawn/RELIC">RELIC</a></b><br />
+      <sub>RELIC is a digital incident reconstruction and evidence investigation workspace designe…</sub><br /><br />
+      <code>★ 0</code> · <code>JavaScript</code>
     </td>
-    <td width="50%" valign="top">
-      <b><a href="https://github.com/wakelawn/Currency-Converter">Currency-Converter</a></b><br />
-      <sub>A Spring Boot REST API for currency conversion using live exchange rates.</sub><br /><br />
-      <code>★ 1</code> · <code>Java</code>
-    </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <b><a href="https://github.com/wakelawn/LSM-TREE-java">LSM-TREE-java</a></b><br />
       <sub>A Java implementation of an LSM-Tree based key-value storage engine.</sub><br /><br />
       <code>★ 1</code> · <code>Java</code>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
-      <b><a href="https://github.com/wakelawn/Salon-demo">Salon-demo</a></b><br />
+      <b><a href="https://github.com/wakelawn/Currency-Converter">Currency-Converter</a></b><br />
+      <sub>A Spring Boot REST API for currency conversion using live exchange rates.</sub><br /><br />
+      <code>★ 1</code> · <code>Java</code>
+    </td>
+    <td width="50%" valign="top">
+      <b><a href="https://github.com/wakelawn/EXPENSE-TRACKER">EXPENSE-TRACKER</a></b><br />
       <sub>No description provided.</sub><br /><br />
-      <code>★ 1</code> · <code>HTML</code>
+      <code>★ 0</code> · <code>Java</code>
     </td>
   </tr>
 </table>
@@ -86,11 +86,11 @@
 ### `> ACTIVITY`
 
 ```text
-Sun  ▒ · ▓ ░ ░ ░ · ▒ ▓ █ · ▓ · · · ▒ ▓ ▓ · ░ ▒ · ░ · · ·    CURRENT STREAK
-Mon  · · █ · ░ ▓ ░ ▓ · ▓ █ █ ░ ▓ · · █ ▒ ░ █ ░ · ░ ░ ▓ ·    0 days
-Tue  █ · ░ · ░ · · · ▓ ░ ░ ▓ ▒ · ░ █ · ░ █ · ▓ ░ · ░ ▓ ░
-Wed  · · ▒ ▓ ▓ ░ · ▒ ░ ▓ ░ · · · █ ░ ░ · ░ ▓ · · · █ █ ·    BEST STREAK
-Thu  · · █ ░ · · ░ ░ ░ ▒ ░ · ░ ░ · ▓ · ▓ ░ · · · ▓ ░ · █    14 days
-Fri  · · ░ ▒ ░ ░ ░ · · ▒ ░ · █ ▓ ░ █ ▓ ░ ▒ · ░ ░ · · · ·
-Sat  █ · · · · ▓ ▓ ▒ ▒ · · ░ · · ▒ █ · ▓ · ░ ▓ · █ ▓ ░ ▒    Less · ░ ▒ ▓ █ More
+Sun  ░ ░ · · · · · · · · · · · █ · · · ░ · · · · · ▓ ░ ▒    CURRENT STREAK
+Mon  · ▓ · ░ · · · · · · · · ░ ░ ▓ · · ▒ ░ · · · ░ ▒ ░ █    1 day
+Tue  ░ ░ · · · · · · · · · · · ░ ░ · ▒ · · · · · ░ █ ░ ·
+Wed  ░ · ░ ░ · · · · · ░ · · · ░ · · ░ ░ · · · ░ ░ ░ ▒ ░    BEST STREAK
+Thu  · · · · · · · · · · · ░ · ░ · · ▓ · · · · · · ▓ ▒ ·    14 days
+Fri  · ░ · ░ · ░ · · · · · ▒ ▒ ░ ░ ░ ░ · · · · · ░ ▓ · ·
+Sat  ▒ · ░ ░ · · · · · · · · ▒ ░ · · ░ · · ░ · · ░ █ · ·    Less · ░ ▒ ▓ █ More
 ```
