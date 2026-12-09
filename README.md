@@ -1,105 +1,57 @@
+<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm RAJ ISLAM</h1>
+
+<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
+
+## 📌 About Me
+- 💡 <em>✏️ A sentence about you and what you do.</em>
+
+## 📊 GitHub Stats & Trophies
+<p align="center">
+  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=wakelawn"><img src="https://www.gitskins.com/api/section/stats?username=wakelawn&theme=github-dark&mode=dark" alt="wakelawn's GitHub Stats" width="49%" /></a>
+  <img src="https://streak-stats.demolab.com/?user=wakelawn&theme=nightowl&hide_border=true&cache_seconds=86400" alt="wakelawn's GitHub Streak" width="49%" />
+</p>
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stack?username=wakelawn&theme=github-dark&mode=dark" alt="Top Languages" />
+</p>
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stats?username=wakelawn&theme=github-dark&mode=dark" alt="RAJ ISLAM's GitHub Trophies" />
+</p>
+<p align="center">
+  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=wakelawn&theme=github-dark&mode=dark" alt="wakelawn's Activity Graph" />
+</p>
+
+## 🛠️ Languages & Tools
+
+> ## Programming Languages
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="PHP" width="48" height="48" style="margin: 4px;" /></p>
+
+> ## Frontend
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="48" height="48" style="margin: 4px;" /> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="Next.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="Tailwind CSS" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain.svg" alt="Bootstrap" width="48" height="48" style="margin: 4px;" /></p>
+
+> ## Backend
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" alt="Express.js" width="48" height="48" style="margin: 4px;" /></p>
+
+> ## Database
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" alt="Redis" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="SQLite" width="48" height="48" style="margin: 4px;" /></p>
+
+> ## DevOps & Cloud
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="Kubernetes" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-icon.svg" alt="AWS" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="Google Cloud" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="Azure" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="Jenkins" width="48" height="48" style="margin: 4px;" /></p>
+
+> ## Tools
+<p align="center"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="Figma" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="Postman" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/webpack/webpack-original.svg" alt="Webpack" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/vitejsdev/vitejsdev-icon.svg" alt="Vite" width="48" height="48" style="margin: 4px;" /></p>
+
+## 🔗 Connect with Me
+<p align="center"><a href="https://www.linkedin.com/in/your-handle" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIN" width="40" height="40" style="margin: 0 8px;"/></a> <a href="mailto:you@example.com" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Gmail" width="40" height="40" style="margin: 0 8px;"/></a></p>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/heatmap?username=wakelawn&theme=github-dark&mode=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=wakelawn&theme=github-dark&mode=dark" />
+  <img alt="github-snake" src="https://www.gitskins.com/api/section/heatmap?username=wakelawn&theme=github-dark&mode=dark" />
+</picture>
+
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=00FF41&center=true&vCenter=true&width=650&lines=%3E+initializing+raj_os...;%3E+java+wizard+%E2%9A%A1;%3E+building+distributed+systems;%3E+there+are+no+bugs+%E2%80%94+only+features;%3E+sudo+rm+-rf+doubts%2F" alt="typing" />
+  <!---->
 </div>
-## wakelawn$ 
 
-    ██████╗  █████╗       ██╗  
-    ██╔══██╗██╔══██╗      ██║    ─────────────────────────────
-    ██████╔╝███████║      ██║         OS      : MD RAJ ISLAM
-    ██╔══██╗██╔══██║      ██║         Kernel  : java-25-lts
-    ██║  ██║██║  ██║██   ██║          Shell   : /bin/trash
-    ╚═╝  ╚═╝╚═╝  ╚═╝╚█████╔╝          DE      : caffeine-wm 2.0
-                     ╚════╝           Memory  : 8GB (7.9GB coffee cache)
-                                      Uptime  : since 2004
-                                      Status  : need money 💵💸
-
----
-
-## wakelawn$  cat about.txt
-
-    ┌──(wakelawn)-[~]
-    └─$ whoami
-     Md Raj Islam — Java craftsman by day, bug hunter by night.
-    └─$ cat mission.txt
-      > traget  : GOOGLE
-      > learning  : React + Spring Boot
-      > collab    : Distributed Code Execution Platform
-      > ask me    : JAVA (warning: I won't stop)
-    └─$ sudo ./launch_portfolio.sh
-      portfolio-three-umber-arnvii9myq.vercel.app 
-    └─$ rm -rf doubts/
-      removed 'doubts' successfully
-
----
-
-## wakelawn$ cat boot.log
-
-    [  OK  ] Reached target ☕ Caffeine Overflow
-    [  OK  ] Mounted /dev/brain
-    [  OK  ] Loaded kernel module: java_virtual_machine.ko
-    [ WARN ] sleep.service failed to start — retrying at 3 AM
-    [ BOOT ] Raj_O.S v2.0 — ALL SYSTEMS GO
-
----
-
-## wakelawn$ cat skills.conf
-
-    java         [███████████████░░░░] 75%  ← ask me about it
-    spring_boot  [████████████░░░░░░░] 60%
-    react        [███████████░░░░░░░░] 55%
-    node.js      [██████████░░░░░░░░░] 50%
-    sql/nosql    [███████████░░░░░░░░] 55%
-    linux        [████████████████░░░] 80%
-    docker       [█████████░░░░░░░░░░] 45%
-    rust         [██████░░░░░░░░░░░░░] 30%  ← loading...
-
----
-
-## wakelawn$ ps aux | grep raj
-
-    PID    PROCESS                    STATUS
-    0001   raj-os/kernel              BUILDING...
-    0002   distributed-code-exec      SEEKING COLLABORATORS
-    0003   react+springboot.service   LEARNING...
-    0004   sleep.service              FAILED — see boot.log
-
----
-
-## wakelawn$$ nmap -sV raj.islam
-
-    Starting Nmap 7.94 ( https://nmap.org )
-    Nmap scan report for raj-os (10.0.0.42)
-    Host is up (0.066s latency).        # 999ms — it's a sign
-
-    PORT       STATE  SERVICE
-    80/tcp     open   linkedin    → linkedin.com/in/md-raj-islam-012200238
-    443/tcp    open   gmail       → islamraj477@gmail.com
-    1337/tcp   open   leetcode    → leetcode.com/wakelawn
-    3000/tcp   open   portfolio   → portfolio-three-umber-arnvii9myq.vercel.app 
-    8080/tcp   open   instagram   → @_re_awaken_
-    22/tcp     open   ssh         → key required (trust handshake first)
-
-Reachable endpoints → [LinkedIn](https://www.linkedin.com/in/md-raj-islam-012200238) · [LeetCode](https://www.leetcode.com/wakelawn) · [Instagram](https://instagram.com/_re_awaken_) · [Portfolio](https://wakelawn.github.io/Portfolio/) · [Gmail](mailto:islamraj477@gmail.com)
-
----
-
-<details>
-<summary><b>My Fun Pic's — click to expand</b></summary>
-<br>
-
-<img width="70" height="70" alt="download" src="https://github.com/user-attachments/assets/47417411-1d97-4754-9801-ee783252e669" />
-<img width="70" height="70" alt="download (1)" src="https://github.com/user-attachments/assets/370a3d34-cf78-4344-b1e7-4ba75b83c564" />
-<img width="70" height="70" alt="download (2)" src="https://github.com/user-attachments/assets/45b3e94c-1c2f-469b-96ac-06707f40d22c" />
-<img width="70" height="70" alt="download (3)" src="https://github.com/user-attachments/assets/c214173b-535c-4e7c-916e-d5143da75ad4" />
-
-
-</details>
-
----
-
-    ┌──(wakelawn)-[~]
-    └─$ exit
-      logout
-      Connection to raj-os closed.
-
-> *"Now go `git push` your limits."* ⚡
+<p align="center"><sub>RAJ ISLAM · <a href="https://www.gitskins.com/readme-generator?template=community-creative-dev-rt3x">creative dev</a> template by <a href="https://www.gitskins.com/creators/himanshu201031">@himanshu201031</a> · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=wakelawn">GitSkins</a></sub></p>
