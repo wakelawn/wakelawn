@@ -1,96 +1,105 @@
 <div align="center">
-
-```text
-┌────────────────────────────────────────────────────────────────────────────┐
-│  ┌───────────────┐        ┌───────────────┐         [13:31 IST]            │
-│  │    \ │ /  .--.│        │   RAJ ISLAM   │          CLEAR 22C             │
-│  │   --(O)--(___)│        └───────────────┘                                │
-│  │    / │ \      │                        [HTM][JAV][JS ][TS ][SH ][CSS]   │
-│  │ .--.      .   │                        ══════════════════════════════   │
-│  └───────────────┘                                                         │
-│              /\    ┌────────────────────────────────┐                      │
-│     \|/     /  \   │ wakelawn@github:~              │       ~   ~          │
-│    ( @ )   /____\  │ $ git log --oneline            │      ┌─────┐         │
-│   [░░░░░]    ||    │ > MERN-NEW: HTML               │      │  c  │═┐       │
-│  ╔═══════════╩╩════│ > MERN_STACK: HTML             │══════└─────┘═╛════╗  │
-│  ║                 │ > kaamora: TypeScript          │                   ║  │
-│  ║                 │ > skills-introduction-…: Shell │     /\_/\   zZ    ║  │
-│  ║                 │ > skills-introduction-t…: code │    ( -.- )        ║  │
-│  ║                 └───────────────┬┬───────────────┘     > ^ <         ║  │
-│──╨─────────────────────────────────┴┴───────────────────────────────────╨──│
-└────────────────────────────────────────────────────────────────────────────┘
-```
-
-<sub>The window shows the weather in India right now. The monitor scrolls my latest repos; the shelf holds a book for each language I write.</sub>
-
-<p>
-  <a href="https://github.com/wakelawn">GitHub</a> · <a href="https://portfolio-three-umber-arnvii9myq.vercel.app">Website</a>
-</p>
-
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=00FF41&center=true&vCenter=true&width=650&lines=%3E+initializing+raj_os...;%3E+java+wizard+%E2%9A%A1;%3E+building+distributed+systems;%3E+there+are+no+bugs+%E2%80%94+only+features;%3E+sudo+rm+-rf+doubts%2F" alt="typing" />
 </div>
+## wakelawn$ 
 
-### `> ABOUT`
+    ██████╗  █████╗       ██╗  
+    ██╔══██╗██╔══██╗      ██║    ─────────────────────────────
+    ██████╔╝███████║      ██║         OS      : MD RAJ ISLAM
+    ██╔══██╗██╔══██║      ██║         Kernel  : java-25-lts
+    ██║  ██║██║  ██║██   ██║          Shell   : /bin/trash
+    ╚═╝  ╚═╝╚═╝  ╚═╝╚█████╔╝          DE      : caffeine-wm 2.0
+                     ╚════╝           Memory  : 8GB (7.9GB coffee cache)
+                                      Uptime  : since 2004
+                                      Status  : need money 💵💸
 
-<table width="100%">
-  <tr>
-    <td valign="middle">
-      <b>RAJ ISLAM</b><br />
-      <code>[ JAVA (SPRING) DEVELOPER ] · [ MERN STACK] · [ Love to collab for projects]</code><br />
-      <sub>Building distributed systems, storage engines &amp; full-stack web apps.</sub><br /><br />
-      <sub>India · 3 followers · 20 repositories · ★ 5 stars</sub>
-    </td>
-    <td width="116" align="right" valign="middle">
-      <img src="./assets/avatar.jpg" alt="RAJ ISLAM" width="104" height="104" />
-    </td>
-  </tr>
-</table>
+---
 
-<table width="100%">
-  <tr>
-    <td width="25%" align="center"><h3>166</h3><sub><code>COMMITS (1Y)</code></sub></td>
-    <td width="25%" align="center"><h3>16</h3><sub><code>PULL REQS</code></sub></td>
-    <td width="25%" align="center"><h3>5</h3><sub><code>STARS</code></sub></td>
-    <td width="25%" align="center"><h3>14D</h3><sub><code>BEST STREAK</code></sub></td>
-  </tr>
-</table>
+## wakelawn$  cat about.txt
 
-### `> PROJECTS`
+    ┌──(wakelawn)-[~]
+    └─$ whoami
+     Md Raj Islam — Java craftsman by day, bug hunter by night.
+    └─$ cat mission.txt
+      > traget  : GOOGLE
+      > learning  : React + Spring Boot
+      > collab    : Distributed Code Execution Platform
+      > ask me    : JAVA (warning: I won't stop)
+    └─$ sudo ./launch_portfolio.sh
+      portfolio-three-umber-arnvii9myq.vercel.app 
+    └─$ rm -rf doubts/
+      removed 'doubts' successfully
 
-<table width="100%">
-  <tr>
-    <td width="50%" valign="top">
-      <b><a href="https://github.com/wakelawn/RELIC">RELIC</a></b><br />
-      <sub>RELIC is a digital incident reconstruction and evidence investigation workspace designe…</sub><br /><br />
-      <code>★ 0</code> · <code>JavaScript</code>
-    </td>
-    <td width="50%" valign="top">
-      <b><a href="https://github.com/wakelawn/LSM-TREE-java">LSM-TREE-java</a></b><br />
-      <sub>A Java implementation of an LSM-Tree based key-value storage engine.</sub><br /><br />
-      <code>★ 1</code> · <code>Java</code>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <b><a href="https://github.com/wakelawn/Currency-Converter">Currency-Converter</a></b><br />
-      <sub>A Spring Boot REST API for currency conversion using live exchange rates.</sub><br /><br />
-      <code>★ 1</code> · <code>Java</code>
-    </td>
-    <td width="50%" valign="top">
-      <b><a href="https://github.com/wakelawn/EXPENSE-TRACKER">EXPENSE-TRACKER</a></b><br />
-      <sub>No description provided.</sub><br /><br />
-      <code>★ 0</code> · <code>Java</code>
-    </td>
-  </tr>
-</table>
+---
 
-### `> ACTIVITY`
+## wakelawn$ cat boot.log
 
-```text
-Sun  ░ ░ · · · · · · · · · · · █ · · · ░ · · · · · ▓ ░ ▒    CURRENT STREAK
-Mon  · ▓ · ░ · · · · · · · · ░ ░ ▓ · · ▒ ░ · · · ░ ▒ ░ █    1 day
-Tue  ░ ░ · · · · · · · · · · · ░ ░ · ▒ · · · · · ░ █ ░ ·
-Wed  ░ · ░ ░ · · · · · ░ · · · ░ · · ░ ░ · · · ░ ░ ░ ▒ ░    BEST STREAK
-Thu  · · · · · · · · · · · ░ · ░ · · ▓ · · · · · · ▓ ▒ ·    14 days
-Fri  · ░ · ░ · ░ · · · · · ▒ ▒ ░ ░ ░ ░ · · · · · ░ ▓ · ·
-Sat  ▒ · ░ ░ · · · · · · · · ▒ ░ · · ░ · · ░ · · ░ █ · ·    Less · ░ ▒ ▓ █ More
-```
+    [  OK  ] Reached target ☕ Caffeine Overflow
+    [  OK  ] Mounted /dev/brain
+    [  OK  ] Loaded kernel module: java_virtual_machine.ko
+    [ WARN ] sleep.service failed to start — retrying at 3 AM
+    [ BOOT ] Raj_O.S v2.0 — ALL SYSTEMS GO
+
+---
+
+## wakelawn$ cat skills.conf
+
+    java         [███████████████░░░░] 75%  ← ask me about it
+    spring_boot  [████████████░░░░░░░] 60%
+    react        [███████████░░░░░░░░] 55%
+    node.js      [██████████░░░░░░░░░] 50%
+    sql/nosql    [███████████░░░░░░░░] 55%
+    linux        [████████████████░░░] 80%
+    docker       [█████████░░░░░░░░░░] 45%
+    rust         [██████░░░░░░░░░░░░░] 30%  ← loading...
+
+---
+
+## wakelawn$ ps aux | grep raj
+
+    PID    PROCESS                    STATUS
+    0001   raj-os/kernel              BUILDING...
+    0002   distributed-code-exec      SEEKING COLLABORATORS
+    0003   react+springboot.service   LEARNING...
+    0004   sleep.service              FAILED — see boot.log
+
+---
+
+## wakelawn$$ nmap -sV raj.islam
+
+    Starting Nmap 7.94 ( https://nmap.org )
+    Nmap scan report for raj-os (10.0.0.42)
+    Host is up (0.066s latency).        # 999ms — it's a sign
+
+    PORT       STATE  SERVICE
+    80/tcp     open   linkedin    → linkedin.com/in/md-raj-islam-012200238
+    443/tcp    open   gmail       → islamraj477@gmail.com
+    1337/tcp   open   leetcode    → leetcode.com/wakelawn
+    3000/tcp   open   portfolio   → portfolio-three-umber-arnvii9myq.vercel.app 
+    8080/tcp   open   instagram   → @_re_awaken_
+    22/tcp     open   ssh         → key required (trust handshake first)
+
+Reachable endpoints → [LinkedIn](https://www.linkedin.com/in/md-raj-islam-012200238) · [LeetCode](https://www.leetcode.com/wakelawn) · [Instagram](https://instagram.com/_re_awaken_) · [Portfolio](https://wakelawn.github.io/Portfolio/) · [Gmail](mailto:islamraj477@gmail.com)
+
+---
+
+<details>
+<summary><b>My Fun Pic's — click to expand</b></summary>
+<br>
+
+<img width="70" height="70" alt="download" src="https://github.com/user-attachments/assets/47417411-1d97-4754-9801-ee783252e669" />
+<img width="70" height="70" alt="download (1)" src="https://github.com/user-attachments/assets/370a3d34-cf78-4344-b1e7-4ba75b83c564" />
+<img width="70" height="70" alt="download (2)" src="https://github.com/user-attachments/assets/45b3e94c-1c2f-469b-96ac-06707f40d22c" />
+<img width="70" height="70" alt="download (3)" src="https://github.com/user-attachments/assets/c214173b-535c-4e7c-916e-d5143da75ad4" />
+
+
+</details>
+
+---
+
+    ┌──(wakelawn)-[~]
+    └─$ exit
+      logout
+      Connection to raj-os closed.
+
+> *"Now go `git push` your limits."* ⚡
