@@ -23,25 +23,25 @@
 <table>
   <tr>
     <td width="50%" align="center">
-      <a href="https://github.com/wakelawn/V.E.I.L">
-        <img src="./assets/project-1.svg" alt="V.E.I.L" width="100%" />
+      <a href="https://github.com/wakelawn/RELIC">
+        <img src="./assets/project-1.svg" alt="RELIC" width="100%" />
       </a>
     </td>
     <td width="50%" align="center">
-      <a href="https://github.com/wakelawn/Currency-Converter">
-        <img src="./assets/project-2.svg" alt="Currency-Converter" width="100%" />
+      <a href="https://github.com/wakelawn/LSM-TREE-java">
+        <img src="./assets/project-2.svg" alt="LSM-TREE-java" width="100%" />
       </a>
     </td>
   </tr>
   <tr>
     <td width="50%" align="center">
-      <a href="https://github.com/wakelawn/LSM-TREE-java">
-        <img src="./assets/project-3.svg" alt="LSM-TREE-java" width="100%" />
+      <a href="https://github.com/wakelawn/Currency-Converter">
+        <img src="./assets/project-3.svg" alt="Currency-Converter" width="100%" />
       </a>
     </td>
     <td width="50%" align="center">
-      <a href="https://github.com/wakelawn/Salon-demo">
-        <img src="./assets/project-4.svg" alt="Salon-demo" width="100%" />
+      <a href="https://github.com/wakelawn/EXPENSE-TRACKER">
+        <img src="./assets/project-4.svg" alt="EXPENSE-TRACKER" width="100%" />
       </a>
     </td>
   </tr>

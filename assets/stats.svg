@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 96" width="880" height="96">
   <rect x="1" y="1" width="878" height="94" rx="10" fill="#0d1117" stroke="#30363d" stroke-width="1.5"/>
   <g font-family="ui-monospace, monospace">
-    <text x="36" y="46" font-size="28" font-weight="800" fill="#f0f6fc">23</text>
-    <text x="36" y="70" font-size="12" letter-spacing="1.5" fill="#8b949e">REPOSITORIES</text>
-    <text x="260" y="46" font-size="28" font-weight="800" fill="#f0f6fc">0</text>
+    <text x="36" y="46" font-size="28" font-weight="800" fill="#f0f6fc">165</text>
+    <text x="36" y="70" font-size="12" letter-spacing="1.5" fill="#8b949e">COMMITS (1Y)</text>
+    <text x="260" y="46" font-size="28" font-weight="800" fill="#f0f6fc">16</text>
     <text x="260" y="70" font-size="12" letter-spacing="1.5" fill="#8b949e">PULL REQS</text>
     <text x="470" y="46" font-size="28" font-weight="800" fill="#f0f6fc">5</text>
     <text x="470" y="70" font-size="12" letter-spacing="1.5" fill="#8b949e">STARS</text>
