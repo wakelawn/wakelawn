@@ -2,11 +2,11 @@
 
 ```text
 ┌────────────────────────────────────────────────────────────────────────────┐
-│  ┌───────────────┐        ┌───────────────┐         [07:56 IST]            │
-│  │    \ │ /  .--.│        │   RAJ ISLAM   │          CLEAR 14C             │
-│  │   --(O)--(___)│        └───────────────┘                                │
-│  │    / │ \      │                        [HTM][JAV][JS ][TS ][RS ][SH ]   │
-│  │ .--.      .   │                        ══════════════════════════════   │
+│  ┌───────────────┐        ┌───────────────┐         [03:28 IST]            │
+│  │  *    _.._  . │        │   RAJ ISLAM   │          NIGHT 16C             │
+│  │      / ,-'    │        └───────────────┘                                │
+│  │  .   \ `-.  * │                        [HTM][JAV][JS ][TS ][RS ][SH ]   │
+│  │       `--'    │                        ══════════════════════════════   │
 │  └───────────────┘                                                         │
 │              /\    ┌────────────────────────────────┐                      │
 │     \|/     /  \   │ wakelawn@github:~              │       ~   ~          │
@@ -37,7 +37,7 @@
       <b>RAJ ISLAM</b><br />
       <code>[ JAVA (SPRING) DEVELOPER ] · [ MERN STACK] · [ Love to collab for projects]</code><br />
       <sub>Building distributed systems, storage engines &amp; full-stack web apps.</sub><br /><br />
-      <sub>India · 3 followers · 21 repositories · ★ 5 stars</sub>
+      <sub>India · 4 followers · 21 repositories · ★ 5 stars</sub>
     </td>
     <td width="116" align="right" valign="middle">
       <img src="./assets/avatar.jpg" alt="RAJ ISLAM" width="104" height="104" />
