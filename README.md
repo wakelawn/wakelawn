@@ -1,27 +1,96 @@
-<p align="center"><img src="assets/hero.svg" alt="Raj Islam — Designed with purpose. Engineered with precision." width="100%" /></p>
-<p align="center"> <a href="https://github.com/wakelawn?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE-WORK-1c1c1e?style=for-the-badge&logo=github&logoColor=white" alt="Explore work" /></a> <a href="https://github.com/wakelawn/V.E.I.L"><img src="https://img.shields.io/badge/FEATURED-V.E.I.L-2997FF?style=for-the-badge" alt="Featured project" /></a> </p>
-<table width="100%"><tr><td width="50%"><img src="assets/about.svg" width="100%" alt="About me" /></td><td width="50%"><img src="assets/focus.svg" width="100%" alt="Current focus" /></td></tr></table>
-<p align="center"><a href="https://github.com/wakelawn/V.E.I.L"><img src="assets/veil.svg" width="100%" alt="V.E.I.L — database intelligence and query optimization. View repository." /></a></p>
-04 / Technical inventory
-<table width="100%"> <tr><td width="50%" align="center"><b>Programming</b>
+<div align="center">
 
-<img src="https://skillicons.dev/icons?i=java,js,ts,py,cpp,php&theme=dark&perline=6" alt="Java, JavaScript, TypeScript, Python, C++, PHP" /></td><td width="50%" align="center"><b>Frontend</b>
+```text
+┌────────────────────────────────────────────────────────────────────────────┐
+│  ┌───────────────┐        ┌───────────────┐         [07:56 IST]            │
+│  │    \ │ /  .--.│        │   RAJ ISLAM   │          CLEAR 14C             │
+│  │   --(O)--(___)│        └───────────────┘                                │
+│  │    / │ \      │                        [HTM][JAV][JS ][TS ][RS ][SH ]   │
+│  │ .--.      .   │                        ══════════════════════════════   │
+│  └───────────────┘                                                         │
+│              /\    ┌────────────────────────────────┐                      │
+│     \|/     /  \   │ wakelawn@github:~              │       ~   ~          │
+│    ( @ )   /____\  │ $ git log --oneline            │      ┌─────┐         │
+│   [░░░░░]    ||    │ > NEXUS: Rust                  │      │  c  │═┐       │
+│  ╔═══════════╩╩════│ > MERN-NEW: HTML               │══════└─────┘═╛════╗  │
+│  ║                 │ > MERN_STACK: HTML             │                   ║  │
+│  ║                 │ > kaamora: TypeScript          │     /\_/\   zZ    ║  │
+│  ║                 │ > skills-introduction-…: Shell │    ( -.- )        ║  │
+│  ║                 └───────────────┬┬───────────────┘     > ^ <         ║  │
+│──╨─────────────────────────────────┴┴───────────────────────────────────╨──│
+└────────────────────────────────────────────────────────────────────────────┘
+```
 
-<img src="https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind,bootstrap&theme=dark&perline=6" alt="Frontend tools" /></td></tr> <tr><td align="center"><b>Backend</b>
+<sub>The window shows the weather in India right now. The monitor scrolls my latest repos; the shelf holds a book for each language I write.</sub>
 
-<img src="https://skillicons.dev/icons?i=spring,nodejs,express,maven,hibernate&theme=dark" alt="Backend tools" /></td><td align="center"><b>Data</b>
+<p>
+  <a href="https://github.com/wakelawn">GitHub</a> · <a href="https://portfolio-three-umber-arnvii9myq.vercel.app">Website</a>
+</p>
 
-<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,sqlite&theme=dark" alt="Databases" /></td></tr> <tr><td align="center"><b>Cloud & DevOps</b>
+</div>
 
-<img src="https://skillicons.dev/icons?i=docker,kubernetes,aws,gcp,azure,jenkins&theme=dark" alt="Cloud and DevOps" /></td><td align="center"><b>Developer toolkit</b>
+### `> ABOUT`
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,idea,figma,postman&theme=dark" alt="Developer tools" /></td></tr> <tr><td align="center" colspan="2"><b>Operating systems & terminal</b>
+<table width="100%">
+  <tr>
+    <td valign="middle">
+      <b>RAJ ISLAM</b><br />
+      <code>[ JAVA (SPRING) DEVELOPER ] · [ MERN STACK] · [ Love to collab for projects]</code><br />
+      <sub>Building distributed systems, storage engines &amp; full-stack web apps.</sub><br /><br />
+      <sub>India · 3 followers · 21 repositories · ★ 5 stars</sub>
+    </td>
+    <td width="116" align="right" valign="middle">
+      <img src="./assets/avatar.jpg" alt="RAJ ISLAM" width="104" height="104" />
+    </td>
+  </tr>
+</table>
 
-<img src="https://skillicons.dev/icons?i=linux,ubuntu,kali,bash,powershell&theme=dark" alt="Linux and shell tools" /></td></tr> </table>
-05 / Development activity
-<table width="100%"><tr><td width="50%"><img src="https://www.gitskins.com/api/section/stats?username=wakelawn&theme=github-dark&mode=dark" width="100%" alt="GitHub statistics" /></td><td width="50%"><img src="https://www.gitskins.com/api/section/stack?username=wakelawn&theme=github-dark&mode=dark" width="100%" alt="Language distribution" /></td></tr></table>
-<p align="center"><img src="https://www.gitskins.com/api/section/heatmap?username=wakelawn&theme=github-dark&mode=dark" width="100%" alt="Contribution heatmap" /></p>
-06 / Establish connection
-<p align="center"><a href="https://github.com/wakelawn"><img src="https://skillicons.dev/icons?i=github&theme=dark" width="46" alt="GitHub" /></a></p>
+<table width="100%">
+  <tr>
+    <td width="25%" align="center"><h3>172</h3><sub><code>COMMITS (1Y)</code></sub></td>
+    <td width="25%" align="center"><h3>16</h3><sub><code>PULL REQS</code></sub></td>
+    <td width="25%" align="center"><h3>5</h3><sub><code>STARS</code></sub></td>
+    <td width="25%" align="center"><h3>14D</h3><sub><code>BEST STREAK</code></sub></td>
+  </tr>
+</table>
 
-<p align="center"><sub>WAKELAWN / ALWAYS IN DEVELOPMENT.</sub></p>
+### `> PROJECTS`
+
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <b><a href="https://github.com/wakelawn/RELIC">RELIC</a></b><br />
+      <sub>RELIC is a digital incident reconstruction and evidence investigation workspace designe…</sub><br /><br />
+      <code>★ 0</code> · <code>JavaScript</code>
+    </td>
+    <td width="50%" valign="top">
+      <b><a href="https://github.com/wakelawn/LSM-TREE-java">LSM-TREE-java</a></b><br />
+      <sub>A Java implementation of an LSM-Tree based key-value storage engine.</sub><br /><br />
+      <code>★ 1</code> · <code>Java</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <b><a href="https://github.com/wakelawn/Currency-Converter">Currency-Converter</a></b><br />
+      <sub>A Spring Boot REST API for currency conversion using live exchange rates.</sub><br /><br />
+      <code>★ 1</code> · <code>Java</code>
+    </td>
+    <td width="50%" valign="top">
+      <b><a href="https://github.com/wakelawn/EXPENSE-TRACKER">EXPENSE-TRACKER</a></b><br />
+      <sub>No description provided.</sub><br /><br />
+      <code>★ 0</code> · <code>Java</code>
+    </td>
+  </tr>
+</table>
+
+### `> ACTIVITY`
+
+```text
+Sun  ░ ░ · · · · · · · · · · · █ · · · ░ · · · · · ▓ ░ ▒    CURRENT STREAK
+Mon  · ▓ · ░ · · · · · · · · ░ ░ ▓ · · ▒ ░ · · · ░ ▒ ░ █    1 day
+Tue  ░ ░ · · · · · · · · · · · ░ ░ · ▒ · · · · · ░ █ ░ ·
+Wed  ░ · ░ ░ · · · · · ░ · · · ░ · · ░ ░ · · · ░ ░ ░ ▒ █    BEST STREAK
+Thu  · · · · · · · · · · · ░ · ░ · · ▓ · · · · · · ▓ ▒ ·    14 days
+Fri  · ░ · ░ · ░ · · · · · ▒ ▒ ░ ░ ░ ░ · · · · · ░ ▓ · ·
+Sat  ▒ · ░ ░ · · · · · · · · ▒ ░ · · ░ · · ░ · · ░ █ · ·    Less · ░ ▒ ▓ █ More
+```
