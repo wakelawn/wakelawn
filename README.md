@@ -2,8 +2,8 @@
 
 ```text
 ┌────────────────────────────────────────────────────────────────────────────┐
-│  ┌───────────────┐        ┌───────────────┐         [09:25 IST]            │
-│  │    \ │ /  .--.│        │   RAJ ISLAM   │          CLEAR 12C             │
+│  ┌───────────────┐        ┌───────────────┐         [17:00 IST]            │
+│  │    \ │ /  .--.│        │   RAJ ISLAM   │          CLEAR 18C             │
 │  │   --(O)--(___)│        └───────────────┘                                │
 │  │    / │ \      │                        [HTM][JAV][JS ][TS ][RS ][SH ]   │
 │  │ .--.      .   │                        ══════════════════════════════   │
@@ -13,8 +13,8 @@
 │    ( @ )   /____\  │ $ git log --oneline            │      ┌─────┐         │
 │   [░░░░░]    ||    │ > Task-Tracker-CLI: code       │      │  c  │═┐       │
 │  ╔═══════════╩╩════│ > NEXUS: Rust                  │══════└─────┘═╛════╗  │
-│  ║                 │ > MERN    : DONE               │                   ║  │
-│  ║                 │ >                              │     /\_/\   zZ    ║  │
+│  ║                 │ > MERN-NEW: HTML               │                   ║  │
+│  ║                 │ > MERN_STACK: HTML             │     /\_/\   zZ    ║  │
 │  ║                 │ > kaamora: TypeScript          │    ( -.- )        ║  │
 │  ║                 └───────────────┬┬───────────────┘     > ^ <         ║  │
 │──╨─────────────────────────────────┴┴───────────────────────────────────╨──│
@@ -47,7 +47,7 @@
 
 <table width="100%">
   <tr>
-    <td width="25%" align="center"><h3>174</h3><sub><code>COMMITS (1Y)</code></sub></td>
+    <td width="25%" align="center"><h3>175</h3><sub><code>COMMITS (1Y)</code></sub></td>
     <td width="25%" align="center"><h3>16</h3><sub><code>PULL REQS</code></sub></td>
     <td width="25%" align="center"><h3>5</h3><sub><code>STARS</code></sub></td>
     <td width="25%" align="center"><h3>14D</h3><sub><code>BEST STREAK</code></sub></td>
@@ -87,10 +87,10 @@
 
 ```text
 Sun  ░ · · · · · · · · · · · █ · · · ░ · · · · · ▓ ░ ▒ ▓    CURRENT STREAK
-Mon  ▓ · ░ · · · · · · · · ░ ░ ▓ · · ▒ ░ · · · ░ ▒ ░ █ ▓    1 day
+Mon  ▓ · ░ · · · · · · · · ░ ░ ▓ · · ▒ ░ · · · ░ ▒ ░ █ ▓    2 days
 Tue  ░ · · · · · · · · · · · ░ ░ · ▒ · · · · · ░ █ ░ · ·
 Wed  · ░ ░ · · · · · ░ · · · ░ · · ░ ░ · · · ░ ░ ░ ▒ █ ▒    BEST STREAK
 Thu  · · · · · · · · · · ░ · ░ · · ▓ · · · · · · ▓ ▒ · ·    14 days
 Fri  ░ · ░ · ░ · · · · · ▒ ▒ ░ ░ ░ ░ · · · · · ░ ▓ · ▒ ░
-Sat  · ░ ░ · · · · · · · · ▒ ░ · · ░ · · ░ · · ░ █ · ▓ ·    Less · ░ ▒ ▓ █ More
+Sat  · ░ ░ · · · · · · · · ▒ ░ · · ░ · · ░ · · ░ █ · ▓ ░    Less · ░ ▒ ▓ █ More
 ```
