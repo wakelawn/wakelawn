@@ -2,18 +2,18 @@
 
 ```text
 ┌────────────────────────────────────────────────────────────────────────────┐
-│  ┌───────────────┐        ┌───────────────┐         [19:25 IST]            │
-│  │  *    .--.    │        │   RAJ ISLAM   │         CLOUDY 14C             │
-│  │  .   (____)   │        └───────────────┘                                │
-│  │   /--\        │                        [HTM][JAV][JS ][TS ][RS ][SH ]   │
-│  │  (____)    .  │                        ══════════════════════════════   │
+│  ┌───────────────┐        ┌───────────────┐         [04:40 IST]            │
+│  │  *    _.._  . │        │   RAJ ISLAM   │          NIGHT 9C              │
+│  │      / ,-'    │        └───────────────┘                                │
+│  │  .   \ `-.  * │                        [HTM][JAV][JS ][TS ][RS ][SH ]   │
+│  │       `--'    │                        ══════════════════════════════   │
 │  └───────────────┘                                                         │
 │              /\    ┌────────────────────────────────┐                      │
 │     \|/     /  \   │ wakelawn@github:~              │       ~   ~          │
 │    ( @ )   /____\  │ $ git log --oneline            │      ┌─────┐         │
-│   [░░░░░]    ||    │ > Task-Tracker-CLI: code       │      │  c  │═┐       │
-│  ╔═══════════╩╩════│ > NEXUS: Rust                  │══════└─────┘═╛════╗  │
-│  ║                 │ > MERN-NEW: HTML               │                   ║  │
+│   [░░░░░]    ||    │ > MERN-NEW: JavaScript         │      │  c  │═┐       │
+│  ╔═══════════╩╩════│ > Task-Tracker-CLI: code       │══════└─────┘═╛════╗  │
+│  ║                 │ > NEXUS: Rust                  │                   ║  │
 │  ║                 │ > MERN_STACK: HTML             │     /\_/\   zZ    ║  │
 │  ║                 │ > kaamora: TypeScript          │    ( -.- )        ║  │
 │  ║                 └───────────────┬┬───────────────┘     > ^ <         ║  │
@@ -47,7 +47,7 @@
 
 <table width="100%">
   <tr>
-    <td width="25%" align="center"><h3>178</h3><sub><code>COMMITS (1Y)</code></sub></td>
+    <td width="25%" align="center"><h3>180</h3><sub><code>COMMITS (1Y)</code></sub></td>
     <td width="25%" align="center"><h3>16</h3><sub><code>PULL REQS</code></sub></td>
     <td width="25%" align="center"><h3>5</h3><sub><code>STARS</code></sub></td>
     <td width="25%" align="center"><h3>14D</h3><sub><code>BEST STREAK</code></sub></td>
