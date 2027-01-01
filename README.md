@@ -2,11 +2,11 @@
 
 ```text
 ┌────────────────────────────────────────────────────────────────────────────┐
-│  ┌───────────────┐        ┌───────────────┐         [04:40 IST]            │
-│  │  *    _.._  . │        │   RAJ ISLAM   │          NIGHT 9C              │
-│  │      / ,-'    │        └───────────────┘                                │
-│  │  .   \ `-.  * │                        [HTM][JAV][JS ][TS ][RS ][SH ]   │
-│  │       `--'    │                        ══════════════════════════════   │
+│  ┌───────────────┐        ┌───────────────┐         [10:58 IST]            │
+│  │    \ │ /  .--.│        │   RAJ ISLAM   │          CLEAR 14C             │
+│  │   --(O)--(___)│        └───────────────┘                                │
+│  │    / │ \      │                        [HTM][JAV][JS ][TS ][RS ][SH ]   │
+│  │ .--.      .   │                        ══════════════════════════════   │
 │  └───────────────┘                                                         │
 │              /\    ┌────────────────────────────────┐                      │
 │     \|/     /  \   │ wakelawn@github:~              │       ~   ~          │
@@ -47,8 +47,8 @@
 
 <table width="100%">
   <tr>
-    <td width="25%" align="center"><h3>180</h3><sub><code>COMMITS (1Y)</code></sub></td>
-    <td width="25%" align="center"><h3>16</h3><sub><code>PULL REQS</code></sub></td>
+    <td width="25%" align="center"><h3>192</h3><sub><code>COMMITS (1Y)</code></sub></td>
+    <td width="25%" align="center"><h3>21</h3><sub><code>PULL REQS</code></sub></td>
     <td width="25%" align="center"><h3>5</h3><sub><code>STARS</code></sub></td>
     <td width="25%" align="center"><h3>14D</h3><sub><code>BEST STREAK</code></sub></td>
   </tr>
@@ -87,10 +87,10 @@
 
 ```text
 Sun  · · · · · · · · · · █ · · · ░ · · · · · ▓ ░ ▒ ▒ · ·    CURRENT STREAK
-Mon  ░ · · · · · · · · ░ ░ ▒ · · ░ ░ · · · ░ ▒ ░ ▓ ▒ · ░    4 days
+Mon  ░ · · · · · · · · ░ ░ ▒ · · ░ ░ · · · ░ ▒ ░ ▓ ▒ · ░    5 days
 Tue  · · · · · · · · · · ░ ░ · ▒ · · · · · ░ █ ░ · · ▒ ░
 Wed  ░ · · · · · ░ · · · ░ · · ░ ░ · · · ░ ░ ░ ░ ▓ ▒ · █    BEST STREAK
 Thu  · · · · · · · · ░ · ░ · · ▒ · · · · · · ▒ ░ · · ░ ▒    14 days
-Fri  ░ · ░ · · · · · ▒ ▒ ░ ░ ░ ░ · · · · · ░ ▒ · ░ ░ · ·
+Fri  ░ · ░ · · · · · ▒ ▒ ░ ░ ░ ░ · · · · · ░ ▒ · ░ ░ · ▓
 Sat  ░ · · · · · · · · ░ ░ · · ░ · · ░ · · ░ █ · ▒ ▒ · ·    Less · ░ ▒ ▓ █ More
 ```
